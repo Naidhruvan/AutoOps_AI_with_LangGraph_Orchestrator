@@ -1,7 +1,7 @@
-🤖 AutoOps AI: Multi-Agent Onboarding Engine
+# 🤖 AutoOps AI: Multi-Agent Onboarding Engine
 AutoOps AI is a fault-tolerant, agentic workflow designed to automate enterprise onboarding. Built with LangGraph, it features a self-healing loop where a Recovery Agent automatically manages API failures without human intervention.
 
-🧠 The Agentic Architecture
+# 🧠 The Agentic Architecture
 Unlike linear scripts, this engine uses a cyclic graph:
 
 Planner Agent: Analyzes input and generates a structured execution plan.
@@ -12,7 +12,7 @@ Orchestrator (Logic): Monitors the state. If a task fails, it routes the workflo
 
 Recovery Agent: Implements a "Retry-with-Backoff" strategy. If a task fails 3 times, it escalates the state to Escalated.
 
-🛠️ Tech Stack
+# 🛠️ Tech Stack
 Orchestration: LangGraph (Stateful Multi-Agent Runtime)
 
 LLM: OpenAI GPT-4o / Gemini 1.5 Flash
@@ -23,7 +23,7 @@ UI/Dashboard: Streamlit
 
 Language: Python 3.10+
 
-🚀 Quick Start
+# 🚀 Quick Start
 1. Installation
 git clone https://github.com/your-username/autoops-ai.git
 cd autoops-ai
